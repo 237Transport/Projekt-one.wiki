@@ -1,0 +1,1 @@
+[Masters Thesis on SMS based Systhems](http://cs.uef.fi/sipu/2011_MSc_Jaiswal_Pankaj.pdf)
