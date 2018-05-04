@@ -1,0 +1,1 @@
+[SMS masters theses](http://cs.uef.fi/sipu/2011_MSc_Jaiswal_Pankaj.pdf)
